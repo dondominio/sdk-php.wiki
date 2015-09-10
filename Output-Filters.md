@@ -5,7 +5,7 @@ By default, the DonDominio API Client for PHP package includes a set of output f
 ## Output filters included with the DonDominio Client
 By default, the DonDominioPHP project includes the following output filters:
 
-##### [Array](https://github.com/dondominio/sdk-php/wiki/JSON-Output-Filter)
+##### [Array](https://github.com/dondominio/sdk-php/wiki/Array-Output-Filter)
 Outputs data as a PHP Array.
 
 ##### [JSON](https://github.com/dondominio/sdk-php/wiki/JSON-Output-Filter)
