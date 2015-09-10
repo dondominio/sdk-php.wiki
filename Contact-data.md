@@ -10,7 +10,7 @@ A ContactID has the format XXX-00000, with varying length. You can obtain this I
 For example, when creating a domain you can specify the ContactID like this:
 
 ```php
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
