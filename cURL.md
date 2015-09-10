@@ -1,6 +1,6 @@
 The DonDominio API Client features a cURL Wrapper to communicate with the DonDominio API using `POST` requests.
 
-You can use this Wrapper to perform direct calls to the API. However, we encourage you to use the [DonDominio API Client object](https://github.com/dondominio/sdk-php/wiki/DonDominio), which is easier to use and automatically performs many tasks.
+You can use this Wrapper to perform direct calls to the API. However, we encourage you to use the [DonDominio API Client object](https://github.com/dondominio/sdk-php/wiki/DonDominioAPI), which is easier to use and automatically performs many tasks.
 
 ## Usage
 Instantiate a new `DonDominioClientPostCurl` object to use the cURL Wrapper. The constructor takes an array of options.
