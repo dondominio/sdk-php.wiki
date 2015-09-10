@@ -14,7 +14,7 @@ include the `DonDominio.php` class and start using it right away:
 ```php
 require_once('path/to/DonDominio.php');
 
-$client = new DonDominio(array(
+$client = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
@@ -27,7 +27,7 @@ DonDominio API.
 For example, to get your account information:
 
 ```php
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
@@ -45,7 +45,7 @@ describes all available methods and formats.
 The DonDominio Client allows you to call the API directly:
 
 ```php
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
