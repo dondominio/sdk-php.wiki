@@ -7,8 +7,8 @@
 * [Contact module](https://github.com/dondominio/sdk-php/wiki/Contact-module)
 * [Domain module](https://github.com/dondominio/sdk-php/wiki/Domain-module)
 * [Tool module](https://github.com/dondominio/sdk-php/wiki/Tool-module)
-* [Examples](https://github.com/dondominio/sdk-php/wiki/Examples)
 
+* [Examples](https://github.com/dondominio/sdk-php/wiki/Examples)
 * [Contact data](https://github.com/dondominio/sdk-php/wiki/Contact-data)
 * [cURL Client](https://github.com/dondominio/sdk-php/wiki/cURL)
 
