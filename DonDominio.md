@@ -1,4 +1,4 @@
-The Base API Client for the DonDominio API is the `DonDominio` class. It's an standalone class that can query the API directly, but also works with module wrappers to provide `[DonDominioResponse](https://github.com/dondominio/sdk-php/wiki/DonDominioResponse/)` objects generated from API calls.
+The Base API Client for the DonDominio API is the `DonDominio` class. It's an standalone class that can query the API directly, but also works with module wrappers to provide [DonDominioResponse](https://github.com/dondominio/sdk-php/wiki/DonDominioResponse/) objects generated from API calls.
 
 ## Class description
 
@@ -25,7 +25,7 @@ The `DonDominio` object accepts the following options inside an associative arra
 | verifySSL | boolean | No | false | Check the SSL certificate from the API |
 | debug | boolean | No | false | Log debug information |
 | debugOutput | string | No | *NULL* | Target of the log information<br>You can provide a filename to store the log, or set this to `NULL` to log to stdout. Setting it to `error_log` will use PHP's built-in error logging system. |
-| response | array | No | | Array of options to pass to the `[DonDominioResponse](https://github.com/dondominio/sdk-php/wiki/DonDominioResponse)` object when using wrappers |
+| response | array | No | | Array of options to pass to the [DonDominioResponse](https://github.com/dondominio/sdk-php/wiki/DonDominioResponse) object when using wrappers |
 
 Additionally, the `response` option accepts the following options:
 
