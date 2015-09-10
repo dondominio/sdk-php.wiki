@@ -4,7 +4,7 @@ The Contact module gives access to the contacts stored in the account.
 All the methods from this module are prefixed with `contact_`. For example:
 
 ```php
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
@@ -24,8 +24,8 @@ Returns a list containing the contacts registered into the account.
 DonDominioResponse contact_list ( [ array $parameters ] )
 ```
 
-###### Heads up!
-The `getList` method is called `list` when using the DonDominio client.
+>**Heads up!**  
+>The `getList` method is called `list` when using the DonDominio client.
 
 ##### Parameters
 | Parameter | Type | Required? | Default | Description |
