@@ -4,7 +4,7 @@ The Domain module gives access to information about domains and tools to create,
 All the methods from this module are prefixed with `domain_`. For example:
 
 ```php
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
@@ -19,7 +19,8 @@ All methods will return a [DonDominioResponse object](https://github.com/dondomi
 ### domain_check()
 Checks the availability of a domain.
 
-**Please note:** Abusing this command can lead to an account suspension.
+>**Please note:**  
+>Abusing this command can lead to an account suspension.
 
 ##### Call
 ```php
@@ -73,8 +74,8 @@ DonDominioResponse domain_checkForTransfer ( string $domain )
 ### domain_create()
 Create/Register a domain.
 
-###### Heads up!
-Before issuing a `create` command, you should first **check the availability** with a `check` command. 
+>**Heads up!**  
+>Before issuing a `create` command, you should first **check the availability** with a `check` command. 
 
 ##### Call
 ```php
@@ -112,8 +113,8 @@ DonDominioResponse domain_create ( string $domain , array $parameters )
 ### domain_transfer()
 Transfer an existing domain to DonDominio.
 
-###### Heads up!
-Before issuing a `transfer` command, you should first **check the availability** with a `check` command.
+>**Heads up!**  
+>Before issuing a `transfer` command, you should first **check the availability** with a `check` command.
 
 ##### Call
 ```php
