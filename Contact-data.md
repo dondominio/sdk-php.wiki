@@ -1,6 +1,6 @@
 Contact data for a domain can be specified by two different means: using a ContactID previously entered in the system, or specifying all the information about the contact when registering or transferring a domain.
 
-**See also:** [Contact Module](https://github.com/dondominio/sdk-php/wiki/Contact), [Domain module](https://github.com/dondominio/sdk-php/wiki/Domain-module)
+**See also:** [Contact Module](https://github.com/dondominio/sdk-php/wiki/Contact-module), [Domain module](https://github.com/dondominio/sdk-php/wiki/Domain-module)
 
 ## Using the ContactID field
 Whenever you need to specify contact information for a domain, you can use the ID of a contact previously created in your account.
