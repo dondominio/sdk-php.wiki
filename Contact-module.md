@@ -1,4 +1,3 @@
-# Contact module
 The Contact module gives access to the contacts stored in the account.
 
 ## Accessing the module
