@@ -21,7 +21,7 @@ Outputs data as plain text, suitable for logging or for displaying in the PHP CL
 Output Filters are available through the `DonDominioResponse` object. To use them, simply call the method `output<FORMAT>`. For example, to get the API response as a JSON:
 
 ```php
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
@@ -109,7 +109,7 @@ $plainText = $responseObject->output('TXT');
 Assuming that you have followed the previous instructions to create & enable the example output filter, this would be the full example to use it:
 
 ```php
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
