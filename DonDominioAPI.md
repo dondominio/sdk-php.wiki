@@ -3,7 +3,7 @@ The Base API Client for the DonDominio API is the `DonDominio` class. It's an st
 ## Class description
 
 ```php
-DonDominio {
+DonDominioAPI {
 	__construct ( [ array $options = array() ] )
 	void setOption ( string $key , string $value )
 	mixed getOption ( string $key )
@@ -11,7 +11,7 @@ DonDominio {
 }
 ```
 ## Options
-The `DonDominio` object accepts the following options inside an associative array:
+The `DonDominioAPI` object accepts the following options inside an associative array:
 
 | Option | Type | Required? | Default | Description |
 | ------ | ---- | --------- | ------- | ----------- |
@@ -31,7 +31,7 @@ Additionally, the `response` option accepts the following options:
 
 | Option | Type | Required? | Default | Description |
 | ------ | ---- | --------- | ------- | ----------- |
-| throwExceptions | boolean | No | true | Enables or disables exceptions throwed from the API wrappers |
+| throwExceptions | boolean | No | true | Enables or disables exceptions thrown from the API wrappers |
 
 ## Available methods
 
