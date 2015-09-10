@@ -1,9 +1,9 @@
-An object representing the response from a command issued to the DonDominio API. Returned by the **Wrapper modules** of the DonDominio Client.
+An object representing the response from a command issued to the DonDominio API. Returned by the **Wrapper modules** of the [DonDominioAPI class](https://github.com/dondominio/sdk-php/wiki/DonDominioAPI/).
 
 ## Example
 
 ```php
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
