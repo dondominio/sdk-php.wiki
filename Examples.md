@@ -3,9 +3,9 @@
 ```php
 <?php
 
-require_once('src/DonDominio.php');
+require_once('src/DonDominioAPI.php');
 
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXX'
 ));
@@ -47,9 +47,9 @@ if(count($domains) > 0){
 ```php
 <?php
 
-require_once('src/DonDominio.php');
+require_once('src/DonDominioAPI.php');
 
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXX'
 ));
@@ -119,9 +119,9 @@ if(count($domains > 0) && $domains[0]['available'] == true){
 ```php
 <?php
 
-require_once('src/DonDominio.php');
+require_once('src/DonDominioAPI.php');
 
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXX'
 ));
