@@ -42,7 +42,7 @@ To specify the contact information, add the following parameters to the API call
 | ownerContactFirstName | string | First name |
 | ownerContactLastName | string | Last name |
 | ownerContactOrgName | string | Organization name<br>Required when `ownerContactType = 'organization' `; otherwise ignored |
-| ownerContactOrgType | string | Type of organization in Spain<br>Required when `ownerContactType = 'organization'` and `ownerCountry = 'ES'`. See the [spanish juridic type codes table](https://docs.dondominio.com/api-esjuridic/) for more information. |
+| ownerContactOrgType | string | Type of organization in Spain<br>Required when `ownerContactType = 'organization'` and `ownerCountry = 'ES'`. See the [spanish juridic type codes table](https://dev.dondominio.com/api/docs/esjuridic/) for more information. |
 | ownerContactIdentNumber | string | Fiscal identification number (VAT number or equivalent) |
 | ownerContactEmail | string | Contact's email address |
 | ownerContactPhone | string | Contact's phone number |
@@ -51,7 +51,7 @@ To specify the contact information, add the following parameters to the API call
 | ownerContactPostalCode | string | Postal code |
 | ownerContactCity | string | City |
 | ownerContactState | string | State or province |
-| ownerContactCountry | string | Country<br>Use the corresponding [country code](https://docs.dondominio.com/country-codes/) |
+| ownerContactCountry | string | Country<br>Use the corresponding [country code](https://dev.dondominio.com/country-codes/) |
 
 To specify administrative, technical, and billing contacts, replace the `owner` part of each field with `admin`, `tech`, or `billing`.
 
