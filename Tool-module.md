@@ -4,7 +4,7 @@ The Tool module provides general utilities.
 All the methods from this module are prefixed with `tool_`. For example:
 
 ```php
-$dondominio = new DonDominio(array(
+$dondominio = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
 	'apipasswd' => 'XXXXXXXXXXXX'
 ));
