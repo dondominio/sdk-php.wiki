@@ -58,7 +58,7 @@ print_r($response['responseData']);
 ```
 
 Note that you'll need to do all the validations and conversions by yourself. The
-[DonDominio Client documentation](https://github.com/dondominio/sdk-php/wiki/DonDominio) covers
+[DonDominio Client documentation](https://github.com/dondominio/sdk-php/wiki/DonDominioAPI) covers
 this method as well.
 
 ## Examples
@@ -69,7 +69,7 @@ a few examples to get started.
 The [DonDominioPHP Wiki](https://github.com/dondominio/sdk-php/wiki/) covers the usage of
 every part of the Client:
 
-* [DonDominio Client object](https://github.com/dondominio/sdk-php/wiki/DonDominioClient)
+* [DonDominio Client object](https://github.com/dondominio/sdk-php/wiki/DonDominioAPI)
 * [DonDominioResponse object](https://github.com/dondominio/sdk-php/wiki/DonDominioResponse)
 * [Specifying Contact Data](https://github.com/dondominio/sdk-php/wiki/Contact-data)
 
