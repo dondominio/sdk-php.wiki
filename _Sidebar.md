@@ -9,6 +9,9 @@
 * [Tool module](https://github.com/dondominio/sdk-php/wiki/Tool-module)
 * [Excamples](https://github.com/dondominio/sdk-php/wiki/Examples)
 
+* [Contact data](https://github.com/dondominio/sdk-php/wiki/Contact-data)
+* [cURL Client](https://github.com/dondominio/sdk-php/wiki/cURL)
+
 **See also**  
 * [API Documentation](https://dev.dondominio.com/api/docs/api/)  
 * [Addons for third-parties](https://dev.dondominio.com/modules/)
