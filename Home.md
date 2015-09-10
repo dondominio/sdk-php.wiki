@@ -12,7 +12,7 @@ To use the client, download the source code, unzip it and place it within your a
 include the `DonDominio.php` class and start using it right away:
 
 ```php
-require_once('path/to/DonDominio.php');
+require_once('path/to/DonDominioAPI.php');
 
 $client = new DonDominioAPI(array(
 	'apiuser' => '00000-XXX',
