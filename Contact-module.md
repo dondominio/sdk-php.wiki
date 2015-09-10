@@ -73,4 +73,4 @@ DonDominioResponse contact_getInfo ( string $contactID [, string $infoType = 'da
 | Field | Type | Description |
 | ----- | ---- | ----------- |
 | **infoType = data** | | |
-| *contactXYZ* | [ContactData](https://github.com/dondominio/sdk-php/wiki/ContactData) | Contact information in multiple fields|
+| *contactXYZ* | [ContactData](https://github.com/dondominio/sdk-php/wiki/Contact-data) | Contact information in multiple fields|
