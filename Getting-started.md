@@ -12,6 +12,16 @@ $client = new DonDominioAPI(array(
 ));
 ```
 
+You can also install the SDK using Composer. Add the SDK to your `require` section on your `composer.json` file and then run `composer install`:
+
+```json
+{
+	"require": {
+		"dondominio/api-sdk-php": "@stable"
+	}
+}
+```
+
 ## Calling the API
 The DonDominio API currently has 4 modules:
 
